@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-18%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-14-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-19%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-4-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 18 | General, Math |
+| **Level 1** | 19 | General, Math |
 
 ### Languages Breakdown
 
-- **PYTHON3**: 10 solutions
+- **PYTHON3**: 11 solutions
 - **PYTHON**: 8 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.30-sort-four-integers) |
 | 2026-12-29 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
 | 2026-12-23 | [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) |
 | 2026-12-22 | [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) |
@@ -43,7 +44,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (18 Problems)</b></summary>
+<summary><b>Level 1 (19 Problems)</b></summary>
 
 #### General (4)
 
@@ -52,7 +53,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.76 - Consecutive Number Triangle Pattern](./Problems/Level-1/General/Q0.76-consecutive-number-triangle-pattern) — `Easy` (python)
 - [Q0.77 - Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) — `Easy` (python)
 
-#### Math (14)
+#### Math (15)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python)
@@ -68,6 +69,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) — `Beginner` (python3)
 - [Q0.16 - Zero Padded Integer Formatting](./Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting) — `Beginner` (python3)
 - [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) — `Beginner` (python3)
+- [Q0.30 - Sort Four Integers](./Problems/Level-1/Math/Q0.30-sort-four-integers) — `Beginner` (python3)
 
 </details>
 
